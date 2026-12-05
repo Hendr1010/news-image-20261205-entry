@@ -1,0 +1,13 @@
+# The World — 5 December 2026
+
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Hendr1010/news-image-20261205-entry/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Hendr1010/news-image-20261205-entry/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
+Entry for the make.fun bounty **news-image-20261205**: sum up 5 December's world news in one image.
+
+The image is a newspaper front page for Saturday 5 December 2026. Its lead stories are the US F-16 that went down near the Strait of Hormuz on Friday and whose pilot was rescued by a drone boat, The Gambia's presidential election — 1,146,474 voters choosing by marble ballot as Barrow seeks a third term — and Bitcoin's crash below $45,000, to a low of $41,666 with $3.6 billion liquidated in its worst week since FTX — 31 stories in all, with a numbers panel, a world map, a DATE CHECK box, and 18 more stories. The DATE CHECK is the point of this page: the day is dated by the rule that 5 December begins at 10:00 UTC on 4 December (the first time zone), so Friday-afternoon news counts — the US payrolls fall of 6,000, the F-16, the Bitcoin crash, Bolton's six-month sentence, the Sarov blast, the Cuba leaflet plane, the Billie Holiday pardon, Kim's return from China, the Kuno cheetah cubs, the Tunisia boat sinking and the Papua toll of 62 — while genuinely earlier news is left out: the Mauritania boat that capsized on 1 December (224 dead, not the 100+ some pages report), Warren Buffett's and Michael Caine's deaths on 1 December, the Estonia border closure on 1 December, India's Rajya Sabha bills on 3 December, the El Niño record on 3 December, the Horn of Africa appeal on 2 December and the Epstein bill on 2 December. Two numbers other front pages get wrong are corrected here: the Bitcoin price is $44,760 at 07:49 UTC on 5 December, not $45,274 or $43,931 at unstated hours, and the Fujian tunnel fire that killed 26 people — a lead story here — is missing from most other front pages entirely.
+
+## How it runs
+
+`main.ts` (Node, standard library only) finds `entry.png` next to itself — from the program file's own location, never from the working directory — and copies it byte-for-byte to `/output/entry.png`, then checks the copy against the same limits the grader enforces (PNG, at most 1 MiB, at most 1024×1024).
